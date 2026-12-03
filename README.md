@@ -125,7 +125,7 @@ python -m pal.s6.separate --ckpt run/best.pt --passt-home /path/to/passt \
     --mix song.wav --query clip.wav --out instrument.wav --residual rest.wav
 ```
 
-No weights or audio are included. MoisesDB, Slakh2100 and MUSDB18-HQ come from their own sources under their own licences.
+No weights or audio are included. MoisesDB, Slakh2100 and MUSDB18-HQ come from their own sources under their own licences. Third-party code and models ting builds on are credited in [`THIRD_PARTY.md`](THIRD_PARTY.md).
 
 ---
 
