@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+.venv*/
+
+# checkpoints, caches and runs
+*.pt
+*.ckpt
+*.npz
+runs/
+run/
+pack/
+ckpt/
+
+# audio and datasets (never committed)
+*.wav
+*.mp3
+*.m4a
+*.flac
+data/

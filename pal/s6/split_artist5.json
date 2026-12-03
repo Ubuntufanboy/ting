@@ -1,0 +1,3643 @@
+{
+ "seed": 0,
+ "train_folds": [
+  1,
+  2,
+  3
+ ],
+ "val_fold": 4,
+ "test_fold": 5,
+ "songs_per_fold": [
+  60,
+  44,
+  44,
+  46,
+  46
+ ],
+ "artists_per_fold": [
+  1,
+  10,
+  10,
+  11,
+  15
+ ],
+ "class_song_support": {
+  "acoustic_guitar": [
+   54,
+   10,
+   27,
+   17,
+   14
+  ],
+  "background_vocals": [
+   26,
+   26,
+   16,
+   25,
+   34
+  ],
+  "bass_guitar": [
+   58,
+   41,
+   37,
+   39,
+   35
+  ],
+  "bass_synth": [
+   2,
+   9,
+   10,
+   6,
+   12
+  ],
+  "brass": [
+   7,
+   1,
+   2,
+   1,
+   2
+  ],
+  "cello_section": [
+   0,
+   0,
+   0,
+   0,
+   1
+  ],
+  "cello_solo": [
+   1,
+   0,
+   0,
+   0,
+   1
+  ],
+  "clean_electric_guitar": [
+   36,
+   19,
+   12,
+   16,
+   15
+  ],
+  "contrabass": [
+   0,
+   1,
+   1,
+   5,
+   2
+  ],
+  "distorted_electric_guitar": [
+   22,
+   32,
+   14,
+   25,
+   20
+  ],
+  "drums": [
+   59,
+   44,
+   43,
+   46,
+   46
+  ],
+  "electric_piano": [
+   17,
+   5,
+   3,
+   5,
+   5
+  ],
+  "flutes": [
+   1,
+   0,
+   0,
+   1,
+   0
+  ],
+  "fx": [
+   3,
+   9,
+   12,
+   6,
+   9
+  ],
+  "grand_piano": [
+   54,
+   4,
+   8,
+   15,
+   13
+  ],
+  "lead_female_singer": [
+   9,
+   19,
+   22,
+   9,
+   10
+  ],
+  "lead_male_singer": [
+   56,
+   25,
+   21,
+   37,
+   37
+  ],
+  "organ": [
+   15,
+   12,
+   4,
+   4,
+   9
+  ],
+  "other_keys_misc": [
+   7,
+   5,
+   4,
+   2,
+   2
+  ],
+  "other_plucked": [
+   7,
+   0,
+   0,
+   0,
+   0
+  ],
+  "other_strings": [
+   1,
+   2,
+   1,
+   1,
+   1
+  ],
+  "other_vocals": [
+   1,
+   0,
+   0,
+   0,
+   1
+  ],
+  "other_wind": [
+   2,
+   0,
+   1,
+   2,
+   0
+  ],
+  "percussion_atonal": [
+   27,
+   12,
+   22,
+   10,
+   16
+  ],
+  "percussion_pitched": [
+   7,
+   3,
+   4,
+   0,
+   4
+  ],
+  "reeds": [
+   2,
+   0,
+   0,
+   7,
+   0
+  ],
+  "string_section": [
+   26,
+   2,
+   2,
+   2,
+   5
+  ],
+  "synth_lead": [
+   2,
+   10,
+   9,
+   8,
+   12
+  ],
+  "synth_pad": [
+   6,
+   6,
+   18,
+   9,
+   12
+  ],
+  "viola_section": [
+   0,
+   0,
+   0,
+   0,
+   1
+  ],
+  "viola_solo": [
+   0,
+   0,
+   0,
+   0,
+   1
+  ]
+ },
+ "sha256": "b7532eaea42e94a66b52f8ffb89304195355e2432a2edfa0957713dfa5f9e304",
+ "note": "artist-grouped; stricter than Banquet's genre-stratified split, not comparable fold-for-fold",
+ "songs": {
+  "014f3712-293b-42af-9f29-0ed1785be792": {
+   "fold": 3,
+   "artist": "Modified Freq",
+   "classes": [
+    "acoustic_guitar",
+    "bass_guitar",
+    "brass",
+    "distorted_electric_guitar",
+    "drums",
+    "lead_male_singer"
+   ],
+   "bleed": false
+  },
+  "01c8ba69-8eee-485b-bab0-41a76f9e8892": {
+   "fold": 3,
+   "artist": "Horizon",
+   "classes": [
+    "bass_synth",
+    "brass",
+    "drums",
+    "grand_piano",
+    "lead_female_singer",
+    "synth_lead"
+   ],
+   "bleed": false
+  },
+  "028c6f6a-f4f6-4795-84f2-a81222b38e7e": {
+   "fold": 3,
+   "artist": "Halos On Hooligans",
+   "classes": [
+    "acoustic_guitar",
+    "background_vocals",
+    "bass_guitar",
+    "bass_synth",
+    "clean_electric_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "fx",
+    "lead_male_singer",
+    "synth_lead"
+   ],
+   "bleed": false
+  },
+  "02ee37da-eea3-42b4-83bf-ab7f243afa13": {
+   "fold": 1,
+   "artist": "Firefly",
+   "classes": [
+    "acoustic_guitar",
+    "bass_guitar",
+    "clean_electric_guitar",
+    "drums",
+    "electric_piano",
+    "grand_piano",
+    "lead_male_singer",
+    "percussion_atonal",
+    "string_section"
+   ],
+   "bleed": true
+  },
+  "0358fd1e-244a-4422-9a42-29b5d68f6e4b": {
+   "fold": 3,
+   "artist": "Frank O Pinions",
+   "classes": [
+    "acoustic_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "grand_piano",
+    "lead_male_singer",
+    "percussion_pitched",
+    "synth_lead"
+   ],
+   "bleed": false
+  },
+  "04204031-4f98-44ba-9c47-98c2f2e6b8fc": {
+   "fold": 4,
+   "artist": "The Followers",
+   "classes": [
+    "background_vocals",
+    "bass_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "lead_male_singer"
+   ],
+   "bleed": false
+  },
+  "045dcfd1-e960-4332-80cc-fdacc4a7c6a7": {
+   "fold": 5,
+   "artist": "The Unfortunates",
+   "classes": [
+    "background_vocals",
+    "bass_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "lead_male_singer"
+   ],
+   "bleed": true
+  },
+  "046ab651-a333-46e1-9d27-ab14ee036c42": {
+   "fold": 2,
+   "artist": "Skipsam Soo",
+   "classes": [
+    "background_vocals",
+    "bass_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "fx",
+    "lead_male_singer",
+    "percussion_atonal"
+   ],
+   "bleed": false
+  },
+  "04798708-6915-4dbc-842e-d394d545d4eb": {
+   "fold": 4,
+   "artist": "PaletteFace",
+   "classes": [
+    "bass_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "lead_male_singer",
+    "synth_lead"
+   ],
+   "bleed": false
+  },
+  "04f22a24-b328-47aa-8251-ce3ae8a64c07": {
+   "fold": 4,
+   "artist": "Iain Kerr & Friends",
+   "classes": [
+    "contrabass",
+    "drums",
+    "grand_piano",
+    "lead_male_singer",
+    "organ"
+   ],
+   "bleed": false
+  },
+  "05b0ab77-2495-438d-8831-e3d81f96c16d": {
+   "fold": 2,
+   "artist": "Battlestar",
+   "classes": [
+    "background_vocals",
+    "bass_guitar",
+    "clean_electric_guitar",
+    "drums",
+    "lead_male_singer"
+   ],
+   "bleed": true
+  },
+  "05e7af85-9721-4b42-952a-ccd34feb6033": {
+   "fold": 2,
+   "artist": "Battlestar",
+   "classes": [
+    "acoustic_guitar",
+    "bass_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "lead_male_singer"
+   ],
+   "bleed": false
+  },
+  "06114cc2-e34d-4f8f-82d3-cf6981572f2f": {
+   "fold": 3,
+   "artist": "Sunny SIde Up",
+   "classes": [
+    "acoustic_guitar",
+    "bass_guitar",
+    "drums",
+    "lead_female_singer",
+    "other_keys_misc"
+   ],
+   "bleed": false
+  },
+  "06bfc6e7-e5ac-4827-bf8e-ffaf1675872f": {
+   "fold": 3,
+   "artist": "Sunny SIde Up",
+   "classes": [
+    "acoustic_guitar",
+    "bass_guitar",
+    "drums",
+    "lead_female_singer",
+    "percussion_atonal"
+   ],
+   "bleed": false
+  },
+  "07c17c22-a321-4a98-a486-ef7ee1bae50e": {
+   "fold": 2,
+   "artist": "The Unfortunates ",
+   "classes": [
+    "acoustic_guitar",
+    "background_vocals",
+    "contrabass",
+    "distorted_electric_guitar",
+    "drums",
+    "lead_male_singer",
+    "percussion_atonal"
+   ],
+   "bleed": false
+  },
+  "07fb2df2-91d6-458d-9230-9638b4edac08": {
+   "fold": 1,
+   "artist": "Firefly",
+   "classes": [
+    "acoustic_guitar",
+    "bass_guitar",
+    "clean_electric_guitar",
+    "drums",
+    "grand_piano",
+    "lead_male_singer",
+    "string_section"
+   ],
+   "bleed": true
+  },
+  "0a589d65-50a3-4999-8f16-b5b6199bceee": {
+   "fold": 2,
+   "artist": "Holy Magick",
+   "classes": [
+    "background_vocals",
+    "bass_guitar",
+    "clean_electric_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "fx",
+    "lead_female_singer",
+    "organ",
+    "synth_lead"
+   ],
+   "bleed": true
+  },
+  "0d528a19-cb0f-4421-b250-444f9343e51c": {
+   "fold": 2,
+   "artist": "Skipsam Soo",
+   "classes": [
+    "background_vocals",
+    "bass_guitar",
+    "clean_electric_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "lead_male_singer"
+   ],
+   "bleed": false
+  },
+  "0e0d57cd-8662-4091-86d4-ed3e35d04ef6": {
+   "fold": 1,
+   "artist": "Firefly",
+   "classes": [
+    "acoustic_guitar",
+    "bass_guitar",
+    "drums",
+    "grand_piano",
+    "lead_male_singer",
+    "percussion_atonal"
+   ],
+   "bleed": false
+  },
+  "0f5fb60c-51d4-4618-871d-650c9e927b79": {
+   "fold": 1,
+   "artist": "Firefly",
+   "classes": [
+    "acoustic_guitar",
+    "background_vocals",
+    "bass_guitar",
+    "cello_solo",
+    "distorted_electric_guitar",
+    "drums",
+    "grand_piano",
+    "lead_male_singer",
+    "other_plucked",
+    "string_section"
+   ],
+   "bleed": true
+  },
+  "11845abc-8ca3-4fb2-bd84-521aeeff56f4": {
+   "fold": 5,
+   "artist": "Andy Bennett",
+   "classes": [
+    "acoustic_guitar",
+    "contrabass",
+    "drums",
+    "lead_male_singer",
+    "organ"
+   ],
+   "bleed": false
+  },
+  "125fc63d-9b69-4170-a46a-42c91bc28446": {
+   "fold": 4,
+   "artist": "Centenary",
+   "classes": [
+    "bass_guitar",
+    "clean_electric_guitar",
+    "drums",
+    "lead_female_singer",
+    "reeds"
+   ],
+   "bleed": true
+  },
+  "13f233aa-a2e5-4683-8533-2f1e344b55b4": {
+   "fold": 5,
+   "artist": "Rivum",
+   "classes": [
+    "background_vocals",
+    "bass_guitar",
+    "clean_electric_guitar",
+    "drums",
+    "electric_piano",
+    "fx",
+    "lead_male_singer",
+    "organ",
+    "percussion_atonal",
+    "string_section",
+    "synth_pad"
+   ],
+   "bleed": true
+  },
+  "152d4f5d-4093-4fa4-a4a4-8a9b3502d89d": {
+   "fold": 3,
+   "artist": "Sunny SIde Up",
+   "classes": [
+    "acoustic_guitar",
+    "bass_guitar",
+    "clean_electric_guitar",
+    "drums",
+    "lead_female_singer",
+    "percussion_atonal",
+    "synth_pad"
+   ],
+   "bleed": false
+  },
+  "169628c5-266d-4e11-993b-440fa5fa2167": {
+   "fold": 3,
+   "artist": "Modified Freq",
+   "classes": [
+    "bass_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "lead_male_singer"
+   ],
+   "bleed": true
+  },
+  "16fb6c39-3834-4cfc-abf4-abb4a8d4646c": {
+   "fold": 3,
+   "artist": "Topsoil",
+   "classes": [
+    "acoustic_guitar",
+    "background_vocals",
+    "bass_guitar",
+    "clean_electric_guitar",
+    "drums",
+    "fx",
+    "lead_male_singer"
+   ],
+   "bleed": true
+  },
+  "174a115f-3688-45dc-8c39-9d05f21758e1": {
+   "fold": 1,
+   "artist": "Firefly",
+   "classes": [
+    "acoustic_guitar",
+    "bass_guitar",
+    "clean_electric_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "grand_piano",
+    "lead_male_singer",
+    "string_section"
+   ],
+   "bleed": true
+  },
+  "1921a83e-0373-4bf7-8dc9-6cc9401c9309": {
+   "fold": 2,
+   "artist": "Sunny Side Up",
+   "classes": [
+    "acoustic_guitar",
+    "bass_guitar",
+    "drums",
+    "lead_female_singer",
+    "percussion_atonal",
+    "synth_pad"
+   ],
+   "bleed": false
+  },
+  "1a32e987-cae8-458f-9c26-d9a6abf5348d": {
+   "fold": 1,
+   "artist": "Firefly",
+   "classes": [
+    "acoustic_guitar",
+    "bass_guitar",
+    "drums",
+    "grand_piano",
+    "lead_male_singer"
+   ],
+   "bleed": true
+  },
+  "1ade22ad-99bc-4954-b2b9-fb9e8fa06d41": {
+   "fold": 2,
+   "artist": "Battlestar",
+   "classes": [
+    "acoustic_guitar",
+    "background_vocals",
+    "bass_guitar",
+    "clean_electric_guitar",
+    "drums",
+    "grand_piano",
+    "lead_male_singer"
+   ],
+   "bleed": false
+  },
+  "1afe1b3b-3e2e-48d3-b859-f50e222cbaf4": {
+   "fold": 1,
+   "artist": "Firefly",
+   "classes": [
+    "acoustic_guitar",
+    "background_vocals",
+    "bass_guitar",
+    "clean_electric_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "electric_piano",
+    "lead_male_singer",
+    "string_section"
+   ],
+   "bleed": true
+  },
+  "1e957e76-d7a2-4b84-bc4a-afa87979ff57": {
+   "fold": 4,
+   "artist": "Iain Kerr & Friends",
+   "classes": [
+    "contrabass",
+    "drums",
+    "electric_piano",
+    "grand_piano",
+    "lead_male_singer"
+   ],
+   "bleed": false
+  },
+  "1ee489e8-55ad-4d4a-8277-24051b85c02d": {
+   "fold": 3,
+   "artist": "Strugzy ft. Mr Peabody",
+   "classes": [
+    "background_vocals",
+    "bass_guitar",
+    "clean_electric_guitar",
+    "drums",
+    "electric_piano",
+    "fx",
+    "lead_male_singer",
+    "organ",
+    "percussion_atonal"
+   ],
+   "bleed": false
+  },
+  "1f98fe4d-26c7-460f-9f68-33964bc4d8d3": {
+   "fold": 3,
+   "artist": "Modified Freq",
+   "classes": [
+    "background_vocals",
+    "bass_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "lead_male_singer"
+   ],
+   "bleed": false
+  },
+  "1fc37390-1769-452d-9bea-19025be4c467": {
+   "fold": 1,
+   "artist": "Firefly",
+   "classes": [
+    "acoustic_guitar",
+    "background_vocals",
+    "bass_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "grand_piano",
+    "lead_male_singer",
+    "percussion_atonal",
+    "string_section"
+   ],
+   "bleed": true
+  },
+  "212bb137-fd01-465e-80f3-a890fb0ebcdd": {
+   "fold": 1,
+   "artist": "Firefly",
+   "classes": [
+    "acoustic_guitar",
+    "bass_guitar",
+    "clean_electric_guitar",
+    "drums",
+    "grand_piano",
+    "lead_male_singer",
+    "percussion_atonal",
+    "synth_pad"
+   ],
+   "bleed": true
+  },
+  "215391aa-1168-42dd-9cab-f8b0c6ff566b": {
+   "fold": 3,
+   "artist": "Modified Freq",
+   "classes": [
+    "bass_guitar",
+    "clean_electric_guitar",
+    "drums",
+    "lead_male_singer",
+    "percussion_atonal",
+    "synth_lead"
+   ],
+   "bleed": false
+  },
+  "21ce1331-6066-4ff4-9a54-f6f62bb5fb0d": {
+   "fold": 3,
+   "artist": "FNDEF",
+   "classes": [
+    "background_vocals",
+    "bass_guitar",
+    "clean_electric_guitar",
+    "drums",
+    "lead_male_singer",
+    "organ",
+    "other_keys_misc",
+    "percussion_atonal",
+    "synth_pad"
+   ],
+   "bleed": true
+  },
+  "22d265ef-ee2b-4aba-8d60-c3430295cd6d": {
+   "fold": 4,
+   "artist": "Lodestone",
+   "classes": [
+    "acoustic_guitar",
+    "bass_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "lead_male_singer"
+   ],
+   "bleed": false
+  },
+  "22ea41a3-1766-4a76-8071-380b27f1869a": {
+   "fold": 3,
+   "artist": "Sunny SIde Up",
+   "classes": [
+    "acoustic_guitar",
+    "bass_guitar",
+    "drums",
+    "lead_female_singer",
+    "percussion_atonal",
+    "synth_pad"
+   ],
+   "bleed": false
+  },
+  "24f8a652-0168-4702-8725-42f9924e6729": {
+   "fold": 5,
+   "artist": "Rivum",
+   "classes": [
+    "background_vocals",
+    "bass_guitar",
+    "clean_electric_guitar",
+    "drums",
+    "electric_piano",
+    "lead_male_singer",
+    "percussion_atonal"
+   ],
+   "bleed": true
+  },
+  "25516a0f-3197-47e4-8fbf-de9500fc68d2": {
+   "fold": 3,
+   "artist": "FNDEF",
+   "classes": [
+    "acoustic_guitar",
+    "background_vocals",
+    "bass_guitar",
+    "bass_synth",
+    "drums",
+    "fx",
+    "grand_piano",
+    "lead_male_singer",
+    "string_section"
+   ],
+   "bleed": false
+  },
+  "25789239-1075-43b9-bfc9-51dff4a29590": {
+   "fold": 4,
+   "artist": "Frank Sermon",
+   "classes": [
+    "background_vocals",
+    "bass_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "lead_male_singer",
+    "organ"
+   ],
+   "bleed": false
+  },
+  "25be35fb-ab11-485c-9b71-4fcb46ef3c2a": {
+   "fold": 4,
+   "artist": "Iain Kerr & Friends",
+   "classes": [
+    "background_vocals",
+    "bass_guitar",
+    "drums",
+    "electric_piano",
+    "grand_piano",
+    "lead_male_singer"
+   ],
+   "bleed": true
+  },
+  "260c431b-72d4-4ac6-bae5-ee49ce5c0fe4": {
+   "fold": 4,
+   "artist": "The Followers",
+   "classes": [
+    "background_vocals",
+    "bass_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "lead_male_singer",
+    "synth_lead"
+   ],
+   "bleed": false
+  },
+  "28748b6e-6125-42f7-998d-2ad734e39b6c": {
+   "fold": 2,
+   "artist": "Holy Magick",
+   "classes": [
+    "bass_guitar",
+    "bass_synth",
+    "drums",
+    "fx",
+    "lead_female_singer",
+    "other_keys_misc",
+    "percussion_atonal",
+    "synth_pad"
+   ],
+   "bleed": false
+  },
+  "2973adc9-6bf8-4422-9f7a-6fd0038eb565": {
+   "fold": 3,
+   "artist": "Sunny SIde Up",
+   "classes": [
+    "acoustic_guitar",
+    "bass_guitar",
+    "drums",
+    "lead_female_singer",
+    "percussion_atonal",
+    "synth_pad"
+   ],
+   "bleed": false
+  },
+  "2a3fd99d-c86f-4275-9321-ad7146364503": {
+   "fold": 5,
+   "artist": "Fr\u00f6st",
+   "classes": [
+    "bass_synth",
+    "drums",
+    "lead_female_singer",
+    "percussion_atonal",
+    "percussion_pitched",
+    "synth_pad"
+   ],
+   "bleed": false
+  },
+  "2b4e8304-c92d-4347-b09e-cfb9b3e29bf2": {
+   "fold": 3,
+   "artist": "Violet Sun",
+   "classes": [
+    "acoustic_guitar",
+    "background_vocals",
+    "bass_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "lead_female_singer"
+   ],
+   "bleed": true
+  },
+  "2c020edb-5947-4fa7-afea-ebc592cea683": {
+   "fold": 2,
+   "artist": "Ritual Slaughter",
+   "classes": [
+    "background_vocals",
+    "bass_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "lead_male_singer"
+   ],
+   "bleed": false
+  },
+  "2d39a32d-5993-4f66-89ff-bf9dabb8e45b": {
+   "fold": 4,
+   "artist": "Ben James",
+   "classes": [
+    "acoustic_guitar",
+    "bass_synth",
+    "drums",
+    "fx",
+    "grand_piano",
+    "lead_male_singer",
+    "string_section",
+    "synth_lead",
+    "synth_pad"
+   ],
+   "bleed": false
+  },
+  "2dc237cd-1637-46f0-8f58-ca68dc6f6031": {
+   "fold": 2,
+   "artist": "Holy Magick",
+   "classes": [
+    "bass_guitar",
+    "clean_electric_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "fx",
+    "grand_piano",
+    "lead_female_singer",
+    "synth_lead"
+   ],
+   "bleed": true
+  },
+  "2e5d996d-43f3-4359-b7c5-afebe9997556": {
+   "fold": 1,
+   "artist": "Firefly",
+   "classes": [
+    "acoustic_guitar",
+    "bass_guitar",
+    "drums",
+    "grand_piano",
+    "lead_male_singer"
+   ],
+   "bleed": true
+  },
+  "30cfc60a-5a57-4000-a05e-65006c8f6f74": {
+   "fold": 1,
+   "artist": "Firefly",
+   "classes": [
+    "acoustic_guitar",
+    "bass_guitar",
+    "clean_electric_guitar",
+    "drums",
+    "electric_piano",
+    "grand_piano",
+    "lead_male_singer",
+    "percussion_atonal"
+   ],
+   "bleed": true
+  },
+  "312bec8d-1c61-43e0-924a-1fb87ddc3e41": {
+   "fold": 1,
+   "artist": "Firefly",
+   "classes": [
+    "acoustic_guitar",
+    "background_vocals",
+    "bass_guitar",
+    "brass",
+    "clean_electric_guitar",
+    "drums",
+    "grand_piano",
+    "lead_male_singer",
+    "other_plucked",
+    "percussion_pitched",
+    "string_section"
+   ],
+   "bleed": false
+  },
+  "322f4d9d-b0c9-4ab3-9e30-544a25331ffd": {
+   "fold": 3,
+   "artist": "Topsoil",
+   "classes": [
+    "background_vocals",
+    "bass_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "lead_male_singer"
+   ],
+   "bleed": false
+  },
+  "334ed0e5-1761-4ee9-9d39-a555eb9b64a0": {
+   "fold": 3,
+   "artist": "Sunny SIde Up",
+   "classes": [
+    "acoustic_guitar",
+    "bass_guitar",
+    "drums",
+    "lead_female_singer",
+    "percussion_atonal",
+    "synth_pad"
+   ],
+   "bleed": false
+  },
+  "33b1d4e9-96d7-4b18-9ffc-199c579aad78": {
+   "fold": 3,
+   "artist": "FNDEF",
+   "classes": [
+    "acoustic_guitar",
+    "background_vocals",
+    "bass_synth",
+    "contrabass",
+    "distorted_electric_guitar",
+    "drums",
+    "fx",
+    "grand_piano",
+    "lead_male_singer",
+    "percussion_atonal",
+    "synth_pad"
+   ],
+   "bleed": false
+  },
+  "35983cdd-3903-46cb-b184-f96274ced57b": {
+   "fold": 4,
+   "artist": "ProRata",
+   "classes": [
+    "background_vocals",
+    "bass_guitar",
+    "bass_synth",
+    "distorted_electric_guitar",
+    "drums",
+    "fx",
+    "grand_piano",
+    "lead_male_singer",
+    "percussion_atonal",
+    "synth_pad"
+   ],
+   "bleed": false
+  },
+  "35a19148-49bf-451d-9a0e-5ab8e914c367": {
+   "fold": 3,
+   "artist": "Violet Sun",
+   "classes": [
+    "acoustic_guitar",
+    "background_vocals",
+    "bass_guitar",
+    "clean_electric_guitar",
+    "drums",
+    "lead_female_singer",
+    "organ"
+   ],
+   "bleed": true
+  },
+  "36ee7fc6-604c-4a75-b4f0-0a9ceef3b9cb": {
+   "fold": 2,
+   "artist": "Battlestar",
+   "classes": [
+    "background_vocals",
+    "bass_guitar",
+    "clean_electric_guitar",
+    "drums",
+    "lead_male_singer"
+   ],
+   "bleed": false
+  },
+  "378742ba-5ba8-44c2-9cfd-8a609decca57": {
+   "fold": 3,
+   "artist": "Sunny SIde Up",
+   "classes": [
+    "acoustic_guitar",
+    "bass_guitar",
+    "drums",
+    "lead_female_singer",
+    "other_keys_misc",
+    "percussion_atonal",
+    "synth_pad"
+   ],
+   "bleed": false
+  },
+  "390b4fea-92be-4fe3-9576-86529f80b4ae": {
+   "fold": 1,
+   "artist": "Firefly",
+   "classes": [
+    "acoustic_guitar",
+    "background_vocals",
+    "bass_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "grand_piano",
+    "lead_male_singer",
+    "other_keys_misc",
+    "other_wind",
+    "percussion_atonal"
+   ],
+   "bleed": true
+  },
+  "3a047d1a-f56d-4bf4-9910-f4f77206e53d": {
+   "fold": 1,
+   "artist": "Firefly",
+   "classes": [
+    "acoustic_guitar",
+    "bass_guitar",
+    "brass",
+    "clean_electric_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "grand_piano",
+    "lead_female_singer",
+    "lead_male_singer",
+    "percussion_pitched",
+    "reeds",
+    "string_section"
+   ],
+   "bleed": true
+  },
+  "3a6023c3-4cd8-46c0-a376-d353743648a9": {
+   "fold": 5,
+   "artist": "Rivum",
+   "classes": [
+    "background_vocals",
+    "bass_guitar",
+    "cello_solo",
+    "clean_electric_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "fx",
+    "grand_piano",
+    "lead_male_singer",
+    "percussion_atonal",
+    "string_section"
+   ],
+   "bleed": false
+  },
+  "3c3b5fdb-f15e-4ba4-884a-b083ce2426c6": {
+   "fold": 2,
+   "artist": "Skipsam Soo",
+   "classes": [
+    "background_vocals",
+    "bass_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "lead_male_singer"
+   ],
+   "bleed": false
+  },
+  "3c557409-3a34-43c2-9159-5421bbad5ecb": {
+   "fold": 2,
+   "artist": "Ritual Slaughter",
+   "classes": [
+    "background_vocals",
+    "bass_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "lead_male_singer"
+   ],
+   "bleed": true
+  },
+  "3e389000-8fdc-4b63-b8b8-ab044273790d": {
+   "fold": 2,
+   "artist": "Holy Magick",
+   "classes": [
+    "background_vocals",
+    "bass_guitar",
+    "clean_electric_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "electric_piano",
+    "lead_female_singer",
+    "organ",
+    "percussion_atonal"
+   ],
+   "bleed": true
+  },
+  "3e41f238-7c48-4a42-ba70-5ee39824a844": {
+   "fold": 2,
+   "artist": "Ritual Slaughter",
+   "classes": [
+    "background_vocals",
+    "bass_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "lead_male_singer"
+   ],
+   "bleed": false
+  },
+  "3e656eec-84d4-4a45-b410-d3817d849f92": {
+   "fold": 1,
+   "artist": "Firefly",
+   "classes": [
+    "acoustic_guitar",
+    "background_vocals",
+    "bass_guitar",
+    "clean_electric_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "grand_piano",
+    "lead_male_singer",
+    "organ",
+    "string_section"
+   ],
+   "bleed": true
+  },
+  "3e7985e5-408f-4cf8-92b9-b9f62f738dd3": {
+   "fold": 4,
+   "artist": "Frank Sermon",
+   "classes": [
+    "acoustic_guitar",
+    "bass_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "lead_male_singer"
+   ],
+   "bleed": true
+  },
+  "3f5233cb-57fa-4772-b389-f295a6f416ae": {
+   "fold": 1,
+   "artist": "Firefly",
+   "classes": [
+    "acoustic_guitar",
+    "background_vocals",
+    "bass_guitar",
+    "clean_electric_guitar",
+    "drums",
+    "grand_piano",
+    "lead_male_singer",
+    "organ",
+    "other_keys_misc",
+    "other_plucked"
+   ],
+   "bleed": true
+  },
+  "4380ad97-2620-4419-a011-ddfa29a87f54": {
+   "fold": 1,
+   "artist": "Firefly",
+   "classes": [
+    "acoustic_guitar",
+    "background_vocals",
+    "bass_guitar",
+    "drums",
+    "electric_piano",
+    "grand_piano",
+    "lead_male_singer",
+    "percussion_atonal",
+    "string_section"
+   ],
+   "bleed": true
+  },
+  "43ca388d-3e62-4df2-b72d-abf407a7aa5a": {
+   "fold": 1,
+   "artist": "Firefly",
+   "classes": [
+    "acoustic_guitar",
+    "bass_guitar",
+    "clean_electric_guitar",
+    "drums",
+    "electric_piano",
+    "grand_piano",
+    "lead_male_singer",
+    "percussion_atonal"
+   ],
+   "bleed": true
+  },
+  "444fcc6d-1ad1-4584-b3e5-bf3f4f613c8f": {
+   "fold": 1,
+   "artist": "Firefly",
+   "classes": [
+    "acoustic_guitar",
+    "bass_guitar",
+    "clean_electric_guitar",
+    "drums",
+    "electric_piano",
+    "grand_piano",
+    "lead_male_singer",
+    "organ",
+    "percussion_atonal",
+    "string_section"
+   ],
+   "bleed": true
+  },
+  "46bc5393-7753-44ae-913b-bd5fa8f33e98": {
+   "fold": 3,
+   "artist": "Sunny SIde Up",
+   "classes": [
+    "acoustic_guitar",
+    "bass_guitar",
+    "percussion_atonal",
+    "percussion_pitched"
+   ],
+   "bleed": false
+  },
+  "4857878a-e44b-4143-90e9-b65d0b704306": {
+   "fold": 4,
+   "artist": "Sour Cherry",
+   "classes": [
+    "acoustic_guitar",
+    "bass_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "fx",
+    "lead_female_singer"
+   ],
+   "bleed": false
+  },
+  "48c78ca6-18e9-42f2-9f05-fdbee90a7786": {
+   "fold": 4,
+   "artist": "Iain Kerr & Friends",
+   "classes": [
+    "acoustic_guitar",
+    "contrabass",
+    "drums",
+    "flutes",
+    "lead_male_singer",
+    "other_keys_misc",
+    "percussion_atonal"
+   ],
+   "bleed": false
+  },
+  "491c1ff5-1e7b-4046-8029-a82d4a8aefb4": {
+   "fold": 5,
+   "artist": "Andy Bennett",
+   "classes": [
+    "acoustic_guitar",
+    "bass_guitar",
+    "drums",
+    "grand_piano",
+    "lead_male_singer",
+    "organ",
+    "percussion_pitched"
+   ],
+   "bleed": false
+  },
+  "49478a32-483f-48d2-a594-d272b44bf587": {
+   "fold": 5,
+   "artist": "Vinegar Stroke",
+   "classes": [
+    "background_vocals",
+    "bass_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "lead_male_singer"
+   ],
+   "bleed": false
+  },
+  "4999a0bf-a753-4e0e-85b1-690259dabf96": {
+   "fold": 5,
+   "artist": "Strugzy",
+   "classes": [
+    "background_vocals",
+    "bass_guitar",
+    "bass_synth",
+    "distorted_electric_guitar",
+    "drums",
+    "fx",
+    "lead_male_singer",
+    "synth_lead",
+    "synth_pad"
+   ],
+   "bleed": false
+  },
+  "49ed7cef-8ffb-4833-bc96-6df7b8ff5b43": {
+   "fold": 1,
+   "artist": "Firefly",
+   "classes": [
+    "acoustic_guitar",
+    "bass_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "grand_piano",
+    "lead_male_singer",
+    "organ",
+    "percussion_atonal"
+   ],
+   "bleed": true
+  },
+  "4a896cde-57c6-4646-b610-1b0b654d0349": {
+   "fold": 1,
+   "artist": "Firefly",
+   "classes": [
+    "background_vocals",
+    "bass_guitar",
+    "clean_electric_guitar",
+    "drums",
+    "grand_piano",
+    "lead_female_singer",
+    "other_strings"
+   ],
+   "bleed": true
+  },
+  "4b9f86f4-23e4-458b-839e-8a63b584bea3": {
+   "fold": 5,
+   "artist": "Vinegar Stroke",
+   "classes": [
+    "bass_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "lead_male_singer"
+   ],
+   "bleed": true
+  },
+  "4cbd6c36-87a2-4d50-86e3-52d39b98fad3": {
+   "fold": 1,
+   "artist": "Firefly",
+   "classes": [
+    "acoustic_guitar",
+    "bass_guitar",
+    "clean_electric_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "grand_piano",
+    "lead_male_singer",
+    "other_keys_misc",
+    "percussion_atonal",
+    "string_section"
+   ],
+   "bleed": false
+  },
+  "524ab371-f6c6-4ff7-b896-e83750c8bef7": {
+   "fold": 4,
+   "artist": "Ben James",
+   "classes": [
+    "background_vocals",
+    "bass_guitar",
+    "clean_electric_guitar",
+    "drums",
+    "electric_piano",
+    "lead_male_singer",
+    "percussion_atonal",
+    "synth_pad"
+   ],
+   "bleed": false
+  },
+  "53808b95-cfe9-461d-a113-ffadf32817a1": {
+   "fold": 5,
+   "artist": "Drawing Hands",
+   "classes": [
+    "background_vocals",
+    "bass_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "grand_piano",
+    "lead_female_singer",
+    "lead_male_singer",
+    "percussion_atonal"
+   ],
+   "bleed": false
+  },
+  "553048ce-7afd-4e0e-b4cb-4896620287a1": {
+   "fold": 1,
+   "artist": "Firefly",
+   "classes": [
+    "acoustic_guitar",
+    "background_vocals",
+    "bass_guitar",
+    "clean_electric_guitar",
+    "drums",
+    "grand_piano",
+    "lead_male_singer",
+    "string_section"
+   ],
+   "bleed": false
+  },
+  "5640831d-7853-4d06-8166-988e2844b652": {
+   "fold": 2,
+   "artist": "Holy Magick",
+   "classes": [
+    "background_vocals",
+    "bass_guitar",
+    "bass_synth",
+    "distorted_electric_guitar",
+    "drums",
+    "lead_female_singer",
+    "organ",
+    "synth_lead"
+   ],
+   "bleed": true
+  },
+  "58efddfb-04b3-4951-858e-e7dbcfccfc21": {
+   "fold": 4,
+   "artist": "PaletteFace",
+   "classes": [
+    "acoustic_guitar",
+    "bass_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "lead_male_singer"
+   ],
+   "bleed": false
+  },
+  "58fa04aa-426f-4e16-a112-29eb6e2f2d3e": {
+   "fold": 5,
+   "artist": "Fr\u00f6st",
+   "classes": [
+    "background_vocals",
+    "bass_guitar",
+    "bass_synth",
+    "drums",
+    "lead_female_singer",
+    "organ",
+    "synth_lead"
+   ],
+   "bleed": true
+  },
+  "5a6df5c7-a58a-479e-bdfb-c5946c221933": {
+   "fold": 1,
+   "artist": "Firefly",
+   "classes": [
+    "acoustic_guitar",
+    "background_vocals",
+    "bass_guitar",
+    "brass",
+    "distorted_electric_guitar",
+    "drums",
+    "grand_piano",
+    "lead_male_singer",
+    "organ",
+    "other_keys_misc",
+    "other_plucked",
+    "other_wind",
+    "percussion_atonal"
+   ],
+   "bleed": true
+  },
+  "5f04798d-c7be-4b8a-90bd-1fcd9946e875": {
+   "fold": 1,
+   "artist": "Firefly",
+   "classes": [
+    "acoustic_guitar",
+    "background_vocals",
+    "bass_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "fx",
+    "grand_piano",
+    "lead_male_singer",
+    "other_plucked",
+    "percussion_atonal",
+    "string_section"
+   ],
+   "bleed": true
+  },
+  "6031b120-f6e2-4999-96ba-a1e31be68ea8": {
+   "fold": 1,
+   "artist": "Firefly",
+   "classes": [
+    "acoustic_guitar",
+    "background_vocals",
+    "bass_guitar",
+    "clean_electric_guitar",
+    "drums",
+    "grand_piano",
+    "lead_male_singer",
+    "percussion_pitched"
+   ],
+   "bleed": false
+  },
+  "606e3380-b062-4b74-88ac-b60d6f4d0a37": {
+   "fold": 5,
+   "artist": "Andy Bennett",
+   "classes": [
+    "acoustic_guitar",
+    "bass_guitar",
+    "drums",
+    "lead_male_singer"
+   ],
+   "bleed": true
+  },
+  "63b68795-0076-476b-a917-dec9e89bf91e": {
+   "fold": 5,
+   "artist": "Rivum",
+   "classes": [
+    "background_vocals",
+    "bass_synth",
+    "clean_electric_guitar",
+    "drums",
+    "electric_piano",
+    "fx",
+    "grand_piano",
+    "lead_male_singer"
+   ],
+   "bleed": true
+  },
+  "64549dc5-4104-4f8c-bce1-560d44e94562": {
+   "fold": 5,
+   "artist": "The Unfortunates",
+   "classes": [
+    "background_vocals",
+    "bass_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "lead_male_singer",
+    "percussion_atonal"
+   ],
+   "bleed": true
+  },
+  "664cc931-4e00-441e-9a78-e7a292515cea": {
+   "fold": 5,
+   "artist": "Fr\u00f6st",
+   "classes": [
+    "background_vocals",
+    "bass_synth",
+    "drums",
+    "lead_female_singer",
+    "percussion_pitched",
+    "synth_lead",
+    "synth_pad"
+   ],
+   "bleed": true
+  },
+  "6681f493-c996-424a-9bdb-c671912ea9db": {
+   "fold": 4,
+   "artist": "Frank Sermon",
+   "classes": [
+    "acoustic_guitar",
+    "background_vocals",
+    "bass_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "lead_male_singer"
+   ],
+   "bleed": false
+  },
+  "69dff382-cfcb-457c-98e5-978450e1b76a": {
+   "fold": 5,
+   "artist": "Juniper",
+   "classes": [
+    "acoustic_guitar",
+    "background_vocals",
+    "bass_guitar",
+    "clean_electric_guitar",
+    "drums",
+    "lead_male_singer"
+   ],
+   "bleed": true
+  },
+  "6a67c964-4514-4bdd-86d4-e290e67ab593": {
+   "fold": 4,
+   "artist": "Iain Kerr & Friends",
+   "classes": [
+    "contrabass",
+    "drums",
+    "electric_piano",
+    "grand_piano",
+    "lead_male_singer"
+   ],
+   "bleed": false
+  },
+  "6b168ae6-9d8a-4dc2-9d27-898e6871bf8b": {
+   "fold": 1,
+   "artist": "Firefly",
+   "classes": [
+    "acoustic_guitar",
+    "background_vocals",
+    "bass_synth",
+    "clean_electric_guitar",
+    "drums",
+    "flutes",
+    "grand_piano",
+    "lead_male_singer",
+    "other_keys_misc",
+    "other_plucked",
+    "percussion_atonal",
+    "string_section",
+    "synth_pad"
+   ],
+   "bleed": true
+  },
+  "6b48c9de-fa34-4635-9718-04e01a03a0fe": {
+   "fold": 5,
+   "artist": " Ritual Slaughter",
+   "classes": [
+    "background_vocals",
+    "bass_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "lead_male_singer"
+   ],
+   "bleed": true
+  },
+  "6c70d5e0-5972-444a-86f8-a558dbb92d92": {
+   "fold": 1,
+   "artist": "Firefly",
+   "classes": [
+    "acoustic_guitar",
+    "background_vocals",
+    "bass_guitar",
+    "drums",
+    "grand_piano",
+    "lead_male_singer",
+    "organ",
+    "other_vocals"
+   ],
+   "bleed": true
+  },
+  "6cd44645-ed19-4ecc-a57c-58d400005b29": {
+   "fold": 4,
+   "artist": "Frank Sermon",
+   "classes": [
+    "background_vocals",
+    "bass_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "grand_piano",
+    "lead_male_singer",
+    "percussion_atonal",
+    "synth_pad"
+   ],
+   "bleed": false
+  },
+  "6ce087b4-e571-4472-9be2-04b5340311c6": {
+   "fold": 1,
+   "artist": "Firefly",
+   "classes": [
+    "acoustic_guitar",
+    "background_vocals",
+    "bass_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "grand_piano",
+    "lead_male_singer",
+    "organ",
+    "string_section"
+   ],
+   "bleed": true
+  },
+  "6ceda40a-88bc-4e98-87c3-dd5c91725d41": {
+   "fold": 2,
+   "artist": "Holy Magick",
+   "classes": [
+    "bass_synth",
+    "clean_electric_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "lead_female_singer",
+    "percussion_pitched",
+    "synth_lead"
+   ],
+   "bleed": true
+  },
+  "6de41c50-0c49-4528-b60b-75c45d3630f4": {
+   "fold": 4,
+   "artist": "Frank Sermon",
+   "classes": [
+    "bass_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "lead_male_singer"
+   ],
+   "bleed": true
+  },
+  "6e50565e-8179-4913-af54-a2a7f0dcab2f": {
+   "fold": 4,
+   "artist": "Centenary",
+   "classes": [
+    "bass_guitar",
+    "clean_electric_guitar",
+    "drums",
+    "lead_female_singer",
+    "reeds"
+   ],
+   "bleed": false
+  },
+  "704f1de9-1d02-4c2b-af05-107a7700a51d": {
+   "fold": 4,
+   "artist": "The Followers",
+   "classes": [
+    "acoustic_guitar",
+    "background_vocals",
+    "bass_guitar",
+    "drums",
+    "lead_male_singer"
+   ],
+   "bleed": false
+  },
+  "7180bffa-dd48-49b9-bc02-f6e3f7f165b0": {
+   "fold": 5,
+   "artist": "Fr\u00f6st",
+   "classes": [
+    "background_vocals",
+    "bass_synth",
+    "drums",
+    "lead_female_singer",
+    "percussion_atonal",
+    "synth_lead",
+    "synth_pad"
+   ],
+   "bleed": false
+  },
+  "72c6f013-11ea-4bf7-93b2-c6ef2c117718": {
+   "fold": 1,
+   "artist": "Firefly",
+   "classes": [
+    "acoustic_guitar",
+    "bass_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "grand_piano",
+    "lead_male_singer",
+    "organ",
+    "percussion_atonal"
+   ],
+   "bleed": true
+  },
+  "731893c6-67b9-42f0-aea6-d1f70c2c9870": {
+   "fold": 2,
+   "artist": "Holy Magick",
+   "classes": [
+    "bass_guitar",
+    "clean_electric_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "fx",
+    "lead_female_singer",
+    "organ",
+    "synth_lead"
+   ],
+   "bleed": true
+  },
+  "737356b2-ce9c-448b-877b-e42b3ed94563": {
+   "fold": 2,
+   "artist": "Holy Magick",
+   "classes": [
+    "acoustic_guitar",
+    "background_vocals",
+    "bass_guitar",
+    "clean_electric_guitar",
+    "drums",
+    "lead_female_singer",
+    "organ",
+    "other_keys_misc",
+    "percussion_atonal",
+    "synth_lead",
+    "synth_pad"
+   ],
+   "bleed": true
+  },
+  "73efd911-79c3-4235-a4ae-45b41d6997b9": {
+   "fold": 2,
+   "artist": "Virtual Tongues",
+   "classes": [
+    "bass_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "lead_male_singer"
+   ],
+   "bleed": false
+  },
+  "747d5c98-665b-4470-a696-7a6cf6968ef1": {
+   "fold": 2,
+   "artist": "Skipsam Soo",
+   "classes": [
+    "background_vocals",
+    "bass_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "fx",
+    "lead_male_singer",
+    "percussion_atonal",
+    "percussion_pitched",
+    "synth_pad"
+   ],
+   "bleed": false
+  },
+  "7524054e-dc67-47e0-8c26-ea1d4d70d2fb": {
+   "fold": 4,
+   "artist": "Centenary",
+   "classes": [
+    "bass_guitar",
+    "clean_electric_guitar",
+    "drums",
+    "lead_female_singer",
+    "reeds"
+   ],
+   "bleed": true
+  },
+  "75be2864-8b5f-45a1-ae09-6ba10f070f33": {
+   "fold": 2,
+   "artist": "Skipsam Soo",
+   "classes": [
+    "bass_guitar",
+    "clean_electric_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "lead_male_singer"
+   ],
+   "bleed": false
+  },
+  "763641c7-488f-4959-a554-fdbce9582644": {
+   "fold": 5,
+   "artist": "The Unfortunates",
+   "classes": [
+    "background_vocals",
+    "bass_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "lead_male_singer"
+   ],
+   "bleed": true
+  },
+  "765d5131-afd9-4ad7-8786-8bef5705c1c2": {
+   "fold": 5,
+   "artist": "Strugzy",
+   "classes": [
+    "background_vocals",
+    "bass_synth",
+    "clean_electric_guitar",
+    "drums",
+    "fx",
+    "lead_male_singer",
+    "other_keys_misc",
+    "other_strings",
+    "synth_pad"
+   ],
+   "bleed": true
+  },
+  "78ef22ce-472f-4f82-8656-16df73b9465f": {
+   "fold": 4,
+   "artist": "Centenary",
+   "classes": [
+    "bass_guitar",
+    "clean_electric_guitar",
+    "drums",
+    "lead_female_singer",
+    "reeds"
+   ],
+   "bleed": false
+  },
+  "793b98a0-c776-4943-87eb-b7e07e50f531": {
+   "fold": 5,
+   "artist": "Evolving Habits",
+   "classes": [
+    "background_vocals",
+    "bass_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "lead_male_singer",
+    "percussion_atonal",
+    "synth_lead"
+   ],
+   "bleed": false
+  },
+  "7a9f3169-7bdf-483c-9634-8e5b097d50df": {
+   "fold": 4,
+   "artist": "Frank Sermon",
+   "classes": [
+    "acoustic_guitar",
+    "background_vocals",
+    "bass_guitar",
+    "clean_electric_guitar",
+    "drums",
+    "grand_piano",
+    "lead_male_singer",
+    "other_wind"
+   ],
+   "bleed": false
+  },
+  "7ba734f0-547e-4142-a9b4-01a0c25b9d1f": {
+   "fold": 1,
+   "artist": "Firefly",
+   "classes": [
+    "acoustic_guitar",
+    "background_vocals",
+    "bass_guitar",
+    "clean_electric_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "grand_piano",
+    "lead_male_singer"
+   ],
+   "bleed": true
+  },
+  "7bfa233c-24ed-4c7a-9096-11e3aa00c55d": {
+   "fold": 1,
+   "artist": "Firefly",
+   "classes": [
+    "acoustic_guitar",
+    "background_vocals",
+    "bass_guitar",
+    "brass",
+    "distorted_electric_guitar",
+    "drums",
+    "grand_piano",
+    "lead_male_singer",
+    "percussion_atonal",
+    "reeds",
+    "string_section"
+   ],
+   "bleed": true
+  },
+  "7dd515b0-e218-425d-b8bf-a75056237d6a": {
+   "fold": 1,
+   "artist": "Firefly",
+   "classes": [
+    "grand_piano",
+    "lead_male_singer"
+   ],
+   "bleed": false
+  },
+  "7e74ce11-1603-440b-8794-b6e665b917e1": {
+   "fold": 4,
+   "artist": "Frank Sermon",
+   "classes": [
+    "acoustic_guitar",
+    "background_vocals",
+    "bass_synth",
+    "distorted_electric_guitar",
+    "drums",
+    "grand_piano",
+    "lead_male_singer",
+    "other_wind"
+   ],
+   "bleed": false
+  },
+  "7efcb55d-c0db-472f-b765-1739ad7536aa": {
+   "fold": 1,
+   "artist": "Firefly",
+   "classes": [
+    "acoustic_guitar",
+    "bass_guitar",
+    "drums",
+    "grand_piano",
+    "lead_male_singer"
+   ],
+   "bleed": true
+  },
+  "8042b88a-6179-406b-9ec4-b45a4cdd4a71": {
+   "fold": 5,
+   "artist": "Rivum",
+   "classes": [
+    "acoustic_guitar",
+    "background_vocals",
+    "bass_guitar",
+    "bass_synth",
+    "clean_electric_guitar",
+    "drums",
+    "fx",
+    "lead_male_singer",
+    "percussion_atonal",
+    "synth_lead",
+    "synth_pad"
+   ],
+   "bleed": false
+  },
+  "810d7318-4c9e-4160-b147-bbdb65d41861": {
+   "fold": 3,
+   "artist": "Horizon",
+   "classes": [
+    "bass_synth",
+    "drums",
+    "fx",
+    "grand_piano",
+    "lead_female_singer",
+    "percussion_pitched",
+    "synth_lead",
+    "synth_pad"
+   ],
+   "bleed": false
+  },
+  "825f697d-5fcd-4429-ba33-23163c726ca7": {
+   "fold": 2,
+   "artist": "Skipsam Soo",
+   "classes": [
+    "background_vocals",
+    "bass_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "lead_male_singer",
+    "synth_pad"
+   ],
+   "bleed": false
+  },
+  "8427760a-b82e-4136-8f12-dfd53cad9bc9": {
+   "fold": 3,
+   "artist": "Sunny SIde Up",
+   "classes": [
+    "acoustic_guitar",
+    "bass_guitar",
+    "drums",
+    "lead_female_singer",
+    "percussion_atonal"
+   ],
+   "bleed": true
+  },
+  "87a5da23-f17b-44da-accf-c04832f81a14": {
+   "fold": 1,
+   "artist": "Firefly",
+   "classes": [
+    "acoustic_guitar",
+    "bass_guitar",
+    "clean_electric_guitar",
+    "drums",
+    "grand_piano",
+    "lead_male_singer",
+    "organ",
+    "percussion_atonal",
+    "percussion_pitched"
+   ],
+   "bleed": true
+  },
+  "8804c154-6294-481a-ad63-bc61162cae2f": {
+   "fold": 1,
+   "artist": "Firefly",
+   "classes": [
+    "acoustic_guitar",
+    "bass_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "electric_piano",
+    "grand_piano",
+    "lead_female_singer",
+    "lead_male_singer",
+    "other_plucked",
+    "percussion_atonal",
+    "string_section"
+   ],
+   "bleed": true
+  },
+  "88b545e5-4d06-4d55-a306-1bd3a2915ee5": {
+   "fold": 2,
+   "artist": "Ritual Slaughter",
+   "classes": [
+    "bass_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "lead_male_singer"
+   ],
+   "bleed": false
+  },
+  "89c515c9-5e93-4cb4-9806-20432d2d074d": {
+   "fold": 1,
+   "artist": "Firefly",
+   "classes": [
+    "acoustic_guitar",
+    "background_vocals",
+    "bass_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "electric_piano",
+    "grand_piano",
+    "lead_male_singer",
+    "string_section"
+   ],
+   "bleed": true
+  },
+  "89f2c781-5c67-4508-a2d6-236744b8c197": {
+   "fold": 5,
+   "artist": "The Unfortunates",
+   "classes": [
+    "acoustic_guitar",
+    "bass_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "lead_male_singer",
+    "organ",
+    "percussion_atonal"
+   ],
+   "bleed": true
+  },
+  "8a307c5d-9d65-4f1c-a024-5eaeff1faa34": {
+   "fold": 3,
+   "artist": "Halos On Hooligans",
+   "classes": [
+    "background_vocals",
+    "bass_guitar",
+    "bass_synth",
+    "clean_electric_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "electric_piano",
+    "fx",
+    "lead_male_singer",
+    "synth_lead",
+    "synth_pad"
+   ],
+   "bleed": false
+  },
+  "8a6c9c1f-4865-404f-a805-1949de36a33c": {
+   "fold": 3,
+   "artist": "Sunny SIde Up",
+   "classes": [
+    "acoustic_guitar",
+    "bass_guitar",
+    "drums",
+    "lead_female_singer",
+    "percussion_atonal",
+    "synth_pad"
+   ],
+   "bleed": false
+  },
+  "8b83ba75-5e35-48c4-b42f-5419da2e6301": {
+   "fold": 1,
+   "artist": "Firefly",
+   "classes": [
+    "acoustic_guitar",
+    "bass_guitar",
+    "drums",
+    "grand_piano",
+    "lead_male_singer"
+   ],
+   "bleed": true
+  },
+  "8ba20549-c038-47c0-a808-e38741135911": {
+   "fold": 5,
+   "artist": "The Tainted",
+   "classes": [
+    "acoustic_guitar",
+    "background_vocals",
+    "bass_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "lead_male_singer"
+   ],
+   "bleed": false
+  },
+  "8ce11544-9a6f-4f1e-ac2f-fc10343f15c8": {
+   "fold": 2,
+   "artist": "Holy Magick",
+   "classes": [
+    "background_vocals",
+    "bass_guitar",
+    "bass_synth",
+    "brass",
+    "distorted_electric_guitar",
+    "drums",
+    "electric_piano",
+    "lead_female_singer",
+    "organ",
+    "other_strings",
+    "percussion_pitched"
+   ],
+   "bleed": true
+  },
+  "8e2d0c5c-6764-4d74-a740-391d7931ffd7": {
+   "fold": 1,
+   "artist": "Firefly",
+   "classes": [
+    "background_vocals",
+    "bass_guitar",
+    "bass_synth",
+    "brass",
+    "clean_electric_guitar",
+    "drums",
+    "fx",
+    "grand_piano",
+    "lead_male_singer",
+    "percussion_atonal",
+    "synth_lead",
+    "synth_pad"
+   ],
+   "bleed": false
+  },
+  "8f36f17f-c033-4c1b-a793-80dce43d507b": {
+   "fold": 5,
+   "artist": "Juniper",
+   "classes": [
+    "acoustic_guitar",
+    "brass",
+    "clean_electric_guitar",
+    "contrabass",
+    "drums",
+    "grand_piano",
+    "lead_male_singer",
+    "viola_solo"
+   ],
+   "bleed": true
+  },
+  "92ba4404-76ff-4523-a787-652057e06c13": {
+   "fold": 4,
+   "artist": "Ben James",
+   "classes": [
+    "background_vocals",
+    "bass_guitar",
+    "bass_synth",
+    "distorted_electric_guitar",
+    "drums",
+    "electric_piano",
+    "fx",
+    "lead_male_singer",
+    "synth_lead",
+    "synth_pad"
+   ],
+   "bleed": false
+  },
+  "93dda0e8-dd76-49e4-b08f-54a82387cdf6": {
+   "fold": 2,
+   "artist": "Holy Magick",
+   "classes": [
+    "bass_guitar",
+    "bass_synth",
+    "clean_electric_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "electric_piano",
+    "lead_female_singer",
+    "organ",
+    "other_keys_misc",
+    "string_section"
+   ],
+   "bleed": true
+  },
+  "94fafb2a-9f4e-4a01-bee9-998008f95f41": {
+   "fold": 3,
+   "artist": "Sunny SIde Up",
+   "classes": [
+    "acoustic_guitar",
+    "bass_guitar",
+    "drums",
+    "lead_female_singer",
+    "percussion_atonal"
+   ],
+   "bleed": false
+  },
+  "95378cf3-e939-42e0-b486-ebf2ca951664": {
+   "fold": 5,
+   "artist": "Vinegar Stroke",
+   "classes": [
+    "bass_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "lead_male_singer"
+   ],
+   "bleed": false
+  },
+  "9653a690-c28c-4e8f-962e-ff7ed18b8ee9": {
+   "fold": 4,
+   "artist": "ProRata",
+   "classes": [
+    "background_vocals",
+    "bass_guitar",
+    "clean_electric_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "fx",
+    "lead_male_singer",
+    "synth_lead",
+    "synth_pad"
+   ],
+   "bleed": false
+  },
+  "97b07e0e-274e-4212-a66b-44210a48724d": {
+   "fold": 2,
+   "artist": "Holy Magick",
+   "classes": [
+    "bass_guitar",
+    "clean_electric_guitar",
+    "drums",
+    "electric_piano",
+    "lead_female_singer",
+    "organ",
+    "percussion_atonal",
+    "synth_lead",
+    "synth_pad"
+   ],
+   "bleed": true
+  },
+  "9ac2612b-e25f-4d27-8d43-b957e7e5a74b": {
+   "fold": 1,
+   "artist": "Firefly",
+   "classes": [
+    "acoustic_guitar",
+    "bass_guitar",
+    "drums",
+    "electric_piano",
+    "grand_piano",
+    "lead_male_singer",
+    "percussion_atonal"
+   ],
+   "bleed": true
+  },
+  "9c8a5c66-f6d8-4425-8671-6b7aa6a2663b": {
+   "fold": 4,
+   "artist": "Oberheads",
+   "classes": [
+    "acoustic_guitar",
+    "background_vocals",
+    "bass_guitar",
+    "drums",
+    "lead_male_singer",
+    "organ",
+    "percussion_atonal"
+   ],
+   "bleed": true
+  },
+  "9ce23a79-20eb-431a-80d2-eda3260ef503": {
+   "fold": 1,
+   "artist": "Firefly",
+   "classes": [
+    "background_vocals",
+    "bass_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "lead_female_singer"
+   ],
+   "bleed": false
+  },
+  "9eb8bc50-cffb-4c19-be0e-d27423e3e102": {
+   "fold": 4,
+   "artist": "Oberheads",
+   "classes": [
+    "acoustic_guitar",
+    "background_vocals",
+    "bass_guitar",
+    "clean_electric_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "lead_male_singer"
+   ],
+   "bleed": false
+  },
+  "9efa702f-c6b1-40bb-93ef-095b34a5b775": {
+   "fold": 3,
+   "artist": "FNDEF",
+   "classes": [
+    "background_vocals",
+    "bass_guitar",
+    "bass_synth",
+    "clean_electric_guitar",
+    "drums",
+    "fx",
+    "grand_piano",
+    "lead_male_singer",
+    "organ",
+    "other_strings",
+    "percussion_atonal",
+    "string_section"
+   ],
+   "bleed": false
+  },
+  "9f581867-9f63-4ec4-8a43-e62c3c4230a6": {
+   "fold": 1,
+   "artist": "Firefly",
+   "classes": [
+    "acoustic_guitar",
+    "bass_guitar",
+    "clean_electric_guitar",
+    "drums",
+    "electric_piano",
+    "lead_female_singer",
+    "organ",
+    "percussion_atonal",
+    "percussion_pitched"
+   ],
+   "bleed": true
+  },
+  "a0b9a4e4-51f5-4c98-a090-0317fb891056": {
+   "fold": 1,
+   "artist": "Firefly",
+   "classes": [
+    "acoustic_guitar",
+    "bass_guitar",
+    "clean_electric_guitar",
+    "drums",
+    "grand_piano",
+    "lead_female_singer",
+    "lead_male_singer",
+    "percussion_atonal",
+    "string_section"
+   ],
+   "bleed": false
+  },
+  "a199697c-3cdc-47c7-a9c7-c1b07dd6c9dd": {
+   "fold": 5,
+   "artist": "Rivum",
+   "classes": [
+    "acoustic_guitar",
+    "background_vocals",
+    "bass_guitar",
+    "clean_electric_guitar",
+    "drums",
+    "fx",
+    "grand_piano",
+    "lead_male_singer",
+    "string_section"
+   ],
+   "bleed": false
+  },
+  "a1dcaeb2-f4e6-4818-b490-09f44d624afc": {
+   "fold": 5,
+   "artist": "Vinegar Stroke",
+   "classes": [
+    "background_vocals",
+    "bass_guitar",
+    "clean_electric_guitar",
+    "drums",
+    "lead_male_singer"
+   ],
+   "bleed": true
+  },
+  "a56d9450-3a26-485c-8ac3-24b6b54e2c1d": {
+   "fold": 3,
+   "artist": "Sunny SIde Up",
+   "classes": [
+    "acoustic_guitar",
+    "bass_guitar",
+    "drums",
+    "lead_female_singer"
+   ],
+   "bleed": false
+  },
+  "aa600069-0a98-45e6-94fa-4000bfe46c25": {
+   "fold": 1,
+   "artist": "Firefly",
+   "classes": [
+    "acoustic_guitar",
+    "bass_guitar",
+    "brass",
+    "clean_electric_guitar",
+    "drums",
+    "electric_piano",
+    "lead_male_singer",
+    "string_section"
+   ],
+   "bleed": true
+  },
+  "aaf0fc7b-d7f5-412c-b3b9-313a7c483666": {
+   "fold": 3,
+   "artist": "Sunny SIde Up",
+   "classes": [
+    "acoustic_guitar",
+    "bass_guitar",
+    "clean_electric_guitar",
+    "drums",
+    "lead_female_singer",
+    "percussion_atonal",
+    "synth_pad"
+   ],
+   "bleed": false
+  },
+  "ad6c3742-e517-42eb-9dec-e74ed05387cc": {
+   "fold": 1,
+   "artist": "Firefly",
+   "classes": [
+    "acoustic_guitar",
+    "bass_guitar",
+    "clean_electric_guitar",
+    "drums",
+    "grand_piano",
+    "lead_male_singer",
+    "organ",
+    "other_keys_misc",
+    "percussion_atonal"
+   ],
+   "bleed": true
+  },
+  "ad9bbefc-8762-46c9-b847-da14b10802b6": {
+   "fold": 3,
+   "artist": "Mansa Musa",
+   "classes": [
+    "bass_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "lead_male_singer",
+    "synth_pad"
+   ],
+   "bleed": false
+  },
+  "adb5e3fd-d039-42e4-b09b-fd0784fa0c82": {
+   "fold": 5,
+   "artist": " Rivum",
+   "classes": [
+    "background_vocals",
+    "bass_guitar",
+    "clean_electric_guitar",
+    "drums",
+    "electric_piano",
+    "fx",
+    "grand_piano",
+    "lead_male_singer",
+    "organ",
+    "other_vocals",
+    "percussion_atonal",
+    "synth_lead"
+   ],
+   "bleed": false
+  },
+  "aefc1609-976b-423e-8516-f7d588d64ff7": {
+   "fold": 1,
+   "artist": "Firefly",
+   "classes": [
+    "acoustic_guitar",
+    "bass_guitar",
+    "clean_electric_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "grand_piano",
+    "lead_male_singer"
+   ],
+   "bleed": true
+  },
+  "afca84b2-0277-4b1b-8696-5f14543f338c": {
+   "fold": 4,
+   "artist": "The Followers",
+   "classes": [
+    "acoustic_guitar",
+    "background_vocals",
+    "bass_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "lead_male_singer",
+    "percussion_atonal"
+   ],
+   "bleed": true
+  },
+  "b207da3d-4baf-485a-98e1-657602479b3a": {
+   "fold": 3,
+   "artist": "Horizon",
+   "classes": [
+    "bass_synth",
+    "drums",
+    "fx",
+    "grand_piano",
+    "lead_female_singer",
+    "other_keys_misc",
+    "percussion_atonal",
+    "synth_lead"
+   ],
+   "bleed": false
+  },
+  "b876b54b-6007-4d36-a6f4-efed8829d5fc": {
+   "fold": 4,
+   "artist": "Centenary",
+   "classes": [
+    "bass_guitar",
+    "clean_electric_guitar",
+    "drums",
+    "lead_female_singer",
+    "reeds"
+   ],
+   "bleed": true
+  },
+  "b8a79d39-346e-4258-a810-572b3b2c9ab1": {
+   "fold": 2,
+   "artist": "Ritual Slaughter",
+   "classes": [
+    "background_vocals",
+    "bass_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "lead_male_singer"
+   ],
+   "bleed": true
+  },
+  "b8d6f3eb-f2d6-4342-af90-6d09f5257b6b": {
+   "fold": 5,
+   "artist": "Vinegar Stroke",
+   "classes": [
+    "bass_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "lead_male_singer"
+   ],
+   "bleed": false
+  },
+  "b92cb1ca-baa9-4c74-b6dc-36389671ed76": {
+   "fold": 3,
+   "artist": "Frank O Pinions",
+   "classes": [
+    "acoustic_guitar",
+    "background_vocals",
+    "drums",
+    "lead_male_singer",
+    "other_wind",
+    "percussion_pitched"
+   ],
+   "bleed": true
+  },
+  "bacbb01f-b877-4d62-8050-992f1d85543a": {
+   "fold": 2,
+   "artist": "Fake Eyes",
+   "classes": [
+    "background_vocals",
+    "bass_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "lead_male_singer"
+   ],
+   "bleed": true
+  },
+  "baea951d-526a-49aa-8329-c8de676341fb": {
+   "fold": 2,
+   "artist": "Sunny Side Up",
+   "classes": [
+    "acoustic_guitar",
+    "bass_guitar",
+    "drums",
+    "lead_female_singer"
+   ],
+   "bleed": true
+  },
+  "bb45cf1a-4c58-4fe3-88ea-97ef27527507": {
+   "fold": 1,
+   "artist": "Firefly",
+   "classes": [
+    "background_vocals",
+    "bass_guitar",
+    "clean_electric_guitar",
+    "drums",
+    "electric_piano",
+    "lead_female_singer",
+    "string_section",
+    "synth_lead",
+    "synth_pad"
+   ],
+   "bleed": false
+  },
+  "bb6d72a2-63ba-405e-a2c1-c7442b4190bb": {
+   "fold": 4,
+   "artist": "Ben James",
+   "classes": [
+    "acoustic_guitar",
+    "background_vocals",
+    "bass_guitar",
+    "drums",
+    "grand_piano",
+    "lead_male_singer",
+    "percussion_atonal",
+    "synth_pad"
+   ],
+   "bleed": false
+  },
+  "bbf40b5a-8ef9-4aec-a6c3-8b8706eb2ba0": {
+   "fold": 2,
+   "artist": "Skipsam Soo",
+   "classes": [
+    "background_vocals",
+    "bass_guitar",
+    "clean_electric_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "lead_male_singer"
+   ],
+   "bleed": false
+  },
+  "bc1f2967-f834-43bd-aadc-95afc897cfe7": {
+   "fold": 5,
+   "artist": "Juniper",
+   "classes": [
+    "acoustic_guitar",
+    "background_vocals",
+    "bass_guitar",
+    "clean_electric_guitar",
+    "drums",
+    "grand_piano",
+    "lead_male_singer",
+    "percussion_atonal"
+   ],
+   "bleed": false
+  },
+  "bc964128-da16-4e4c-af95-4d1211e78c70": {
+   "fold": 1,
+   "artist": "Firefly",
+   "classes": [
+    "acoustic_guitar",
+    "bass_guitar",
+    "clean_electric_guitar",
+    "drums",
+    "grand_piano",
+    "lead_male_singer",
+    "organ"
+   ],
+   "bleed": false
+  },
+  "bd065894-3521-415f-b39f-5a6980f024fb": {
+   "fold": 2,
+   "artist": "Virtual Tongues",
+   "classes": [
+    "bass_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "lead_male_singer"
+   ],
+   "bleed": false
+  },
+  "bdcc429e-ed95-40d3-a1af-bad268d66b25": {
+   "fold": 1,
+   "artist": "Firefly",
+   "classes": [
+    "background_vocals",
+    "bass_guitar",
+    "clean_electric_guitar",
+    "drums",
+    "fx",
+    "grand_piano",
+    "lead_female_singer",
+    "lead_male_singer",
+    "percussion_atonal",
+    "percussion_pitched",
+    "synth_pad"
+   ],
+   "bleed": true
+  },
+  "bdd109ec-d5dd-4d91-92ad-66b679518026": {
+   "fold": 5,
+   "artist": "Juniper",
+   "classes": [
+    "acoustic_guitar",
+    "background_vocals",
+    "bass_guitar",
+    "clean_electric_guitar",
+    "drums",
+    "lead_male_singer",
+    "percussion_atonal",
+    "viola_section"
+   ],
+   "bleed": false
+  },
+  "c228818e-eabe-434b-9d60-2fb84a6c5b2a": {
+   "fold": 1,
+   "artist": "Firefly",
+   "classes": [
+    "acoustic_guitar",
+    "bass_guitar",
+    "clean_electric_guitar",
+    "drums",
+    "grand_piano",
+    "lead_male_singer",
+    "percussion_atonal",
+    "string_section",
+    "synth_pad"
+   ],
+   "bleed": true
+  },
+  "c2330200-ad8e-4848-8c2b-b70612f4b80e": {
+   "fold": 1,
+   "artist": "Firefly",
+   "classes": [
+    "acoustic_guitar",
+    "bass_guitar",
+    "drums",
+    "grand_piano",
+    "lead_male_singer"
+   ],
+   "bleed": true
+  },
+  "c2ba72ec-cf74-4155-a7c1-ddd921ac41d3": {
+   "fold": 4,
+   "artist": "Greenbacks",
+   "classes": [
+    "bass_guitar",
+    "clean_electric_guitar",
+    "drums",
+    "lead_male_singer"
+   ],
+   "bleed": false
+  },
+  "c6d73235-1dd5-4085-a3b3-50a3466c6168": {
+   "fold": 4,
+   "artist": "Centenary",
+   "classes": [
+    "bass_guitar",
+    "clean_electric_guitar",
+    "drums",
+    "lead_female_singer",
+    "reeds"
+   ],
+   "bleed": true
+  },
+  "c70471f9-9c4a-41c9-b8f8-20ac38847a8e": {
+   "fold": 2,
+   "artist": "Holy Magick",
+   "classes": [
+    "bass_guitar",
+    "clean_electric_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "grand_piano",
+    "lead_female_singer",
+    "organ",
+    "other_strings",
+    "percussion_atonal"
+   ],
+   "bleed": true
+  },
+  "c8752696-4ae5-4e47-b2ad-622496966fa9": {
+   "fold": 4,
+   "artist": "The Followers",
+   "classes": [
+    "acoustic_guitar",
+    "bass_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "lead_male_singer"
+   ],
+   "bleed": true
+  },
+  "c8f42ad5-5a2f-4398-b9d9-207fd4fcc551": {
+   "fold": 4,
+   "artist": "The Followers",
+   "classes": [
+    "bass_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "lead_male_singer",
+    "synth_lead"
+   ],
+   "bleed": true
+  },
+  "ca080447-fe99-4f6d-98c9-c69b68dacba3": {
+   "fold": 4,
+   "artist": "The Followers",
+   "classes": [
+    "acoustic_guitar",
+    "background_vocals",
+    "bass_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "lead_male_singer"
+   ],
+   "bleed": true
+  },
+  "cc3e4991-6cce-40fe-a917-81a4fbb92ea6": {
+   "fold": 2,
+   "artist": "Liquid Biscuit",
+   "classes": [
+    "acoustic_guitar",
+    "background_vocals",
+    "bass_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "lead_male_singer",
+    "organ"
+   ],
+   "bleed": false
+  },
+  "cc7f7675-d3c8-4a49-a2d7-a8959b694004": {
+   "fold": 1,
+   "artist": "Firefly",
+   "classes": [
+    "acoustic_guitar",
+    "bass_guitar",
+    "drums",
+    "grand_piano",
+    "lead_male_singer"
+   ],
+   "bleed": true
+  },
+  "cda46831-26d1-4dd8-ac50-6004d27d45dd": {
+   "fold": 3,
+   "artist": "Sunny SIde Up",
+   "classes": [
+    "acoustic_guitar",
+    "bass_guitar",
+    "drums",
+    "lead_female_singer",
+    "percussion_atonal",
+    "synth_pad"
+   ],
+   "bleed": false
+  },
+  "cff5bcde-6a15-4c5b-b529-e1c528c46335": {
+   "fold": 1,
+   "artist": "Firefly",
+   "classes": [
+    "acoustic_guitar",
+    "background_vocals",
+    "bass_guitar",
+    "drums",
+    "grand_piano",
+    "lead_male_singer",
+    "organ"
+   ],
+   "bleed": true
+  },
+  "d028d7c2-45c1-4846-b7df-4964238fd460": {
+   "fold": 5,
+   "artist": "Fr\u00f6st",
+   "classes": [
+    "background_vocals",
+    "bass_synth",
+    "drums",
+    "lead_female_singer",
+    "synth_lead",
+    "synth_pad"
+   ],
+   "bleed": false
+  },
+  "d2401d3d-967c-46be-b9a0-3da571105158": {
+   "fold": 4,
+   "artist": "Frank Sermon",
+   "classes": [
+    "acoustic_guitar",
+    "background_vocals",
+    "bass_guitar",
+    "clean_electric_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "grand_piano",
+    "lead_male_singer",
+    "other_keys_misc"
+   ],
+   "bleed": false
+  },
+  "d4262245-3143-4c05-8423-6cbdc6253042": {
+   "fold": 5,
+   "artist": "Fr\u00f6st",
+   "classes": [
+    "background_vocals",
+    "bass_guitar",
+    "bass_synth",
+    "drums",
+    "lead_female_singer",
+    "synth_lead",
+    "synth_pad"
+   ],
+   "bleed": false
+  },
+  "d45bb3a6-eb80-44b3-b2ef-56cc9d5b4914": {
+   "fold": 3,
+   "artist": "Sunny SIde Up",
+   "classes": [
+    "acoustic_guitar",
+    "bass_guitar",
+    "drums",
+    "lead_female_singer",
+    "percussion_atonal"
+   ],
+   "bleed": false
+  },
+  "d4df499c-e394-4753-b459-e167e6a58bad": {
+   "fold": 2,
+   "artist": "Holy Magick",
+   "classes": [
+    "bass_guitar",
+    "bass_synth",
+    "clean_electric_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "fx",
+    "lead_female_singer",
+    "organ",
+    "other_keys_misc",
+    "percussion_atonal",
+    "synth_lead"
+   ],
+   "bleed": true
+  },
+  "d4fe2408-c123-4739-93bb-22f558ae99d7": {
+   "fold": 1,
+   "artist": "Firefly",
+   "classes": [
+    "acoustic_guitar",
+    "bass_guitar",
+    "clean_electric_guitar",
+    "drums",
+    "electric_piano",
+    "grand_piano",
+    "lead_male_singer",
+    "string_section"
+   ],
+   "bleed": true
+  },
+  "d624037a-1a76-4dd9-9e60-4ba380748a0b": {
+   "fold": 4,
+   "artist": "The Followers",
+   "classes": [
+    "background_vocals",
+    "bass_guitar",
+    "clean_electric_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "grand_piano",
+    "lead_male_singer",
+    "other_strings",
+    "percussion_atonal"
+   ],
+   "bleed": true
+  },
+  "d7d28204-a8ac-4c2b-bb3c-c941f4a00b85": {
+   "fold": 2,
+   "artist": "James Graydon",
+   "classes": [
+    "acoustic_guitar",
+    "background_vocals",
+    "bass_guitar",
+    "drums",
+    "grand_piano",
+    "lead_male_singer",
+    "string_section"
+   ],
+   "bleed": true
+  },
+  "d890ff35-300d-49f2-8054-49ab47262987": {
+   "fold": 5,
+   "artist": "Juniper",
+   "classes": [
+    "acoustic_guitar",
+    "background_vocals",
+    "bass_guitar",
+    "cello_section",
+    "drums",
+    "grand_piano",
+    "lead_male_singer",
+    "percussion_atonal"
+   ],
+   "bleed": false
+  },
+  "d8f0e410-5761-4d4a-9000-effe11089bbd": {
+   "fold": 2,
+   "artist": "Battlestar",
+   "classes": [
+    "acoustic_guitar",
+    "background_vocals",
+    "bass_guitar",
+    "clean_electric_guitar",
+    "drums",
+    "lead_male_singer"
+   ],
+   "bleed": false
+  },
+  "dbb07bdc-2706-4e67-8b59-43f98cf1608a": {
+   "fold": 3,
+   "artist": "FNDEF",
+   "classes": [
+    "background_vocals",
+    "bass_guitar",
+    "clean_electric_guitar",
+    "drums",
+    "electric_piano",
+    "fx",
+    "lead_male_singer",
+    "synth_lead",
+    "synth_pad"
+   ],
+   "bleed": false
+  },
+  "dc61c44e-a771-47a9-8934-a0eb8f3e08ac": {
+   "fold": 3,
+   "artist": "Modified Freq",
+   "classes": [
+    "bass_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "lead_male_singer",
+    "synth_lead"
+   ],
+   "bleed": true
+  },
+  "dda2c057-6d73-43fa-a130-d7d6562c09ca": {
+   "fold": 3,
+   "artist": "Modified Freq",
+   "classes": [
+    "bass_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "lead_male_singer"
+   ],
+   "bleed": true
+  },
+  "de22c812-b5c3-4c7d-92aa-f62faf8b63f7": {
+   "fold": 4,
+   "artist": "Iain Kerr & Friends",
+   "classes": [
+    "background_vocals",
+    "contrabass",
+    "drums",
+    "grand_piano",
+    "lead_male_singer",
+    "organ"
+   ],
+   "bleed": true
+  },
+  "dfb0e076-cb6b-4dcc-9934-c60070ff04d7": {
+   "fold": 1,
+   "artist": "Firefly",
+   "classes": [
+    "acoustic_guitar",
+    "bass_guitar",
+    "clean_electric_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "electric_piano",
+    "grand_piano",
+    "lead_male_singer"
+   ],
+   "bleed": true
+  },
+  "e1108928-9776-434c-bc57-c32dfdb7839c": {
+   "fold": 5,
+   "artist": "HoundedSoul",
+   "classes": [
+    "bass_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "grand_piano",
+    "lead_male_singer",
+    "string_section"
+   ],
+   "bleed": false
+  },
+  "e2ccbc17-44bf-431a-af2b-4cf2fbd19a72": {
+   "fold": 1,
+   "artist": "Firefly",
+   "classes": [
+    "acoustic_guitar",
+    "bass_guitar",
+    "brass",
+    "clean_electric_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "electric_piano",
+    "grand_piano",
+    "lead_male_singer",
+    "organ",
+    "percussion_atonal"
+   ],
+   "bleed": true
+  },
+  "e2e4ce50-cd0d-4144-809d-4cf8c8e4912e": {
+   "fold": 5,
+   "artist": "Fr\u00f6st",
+   "classes": [
+    "background_vocals",
+    "bass_synth",
+    "drums",
+    "electric_piano",
+    "fx",
+    "grand_piano",
+    "lead_female_singer",
+    "organ",
+    "other_keys_misc",
+    "percussion_atonal",
+    "synth_lead",
+    "synth_pad"
+   ],
+   "bleed": true
+  },
+  "e37cdb09-e648-4e9b-bc06-d178a964161c": {
+   "fold": 1,
+   "artist": "Firefly",
+   "classes": [
+    "acoustic_guitar",
+    "background_vocals",
+    "bass_guitar",
+    "clean_electric_guitar",
+    "drums",
+    "electric_piano",
+    "grand_piano",
+    "lead_male_singer",
+    "other_keys_misc",
+    "percussion_pitched"
+   ],
+   "bleed": false
+  },
+  "e3ab3975-033b-40e2-b538-09396b3d4244": {
+   "fold": 4,
+   "artist": "Centenary",
+   "classes": [
+    "bass_guitar",
+    "clean_electric_guitar",
+    "drums",
+    "lead_female_singer",
+    "reeds"
+   ],
+   "bleed": false
+  },
+  "e4de8632-6f69-4c63-8081-f4c2b77b40df": {
+   "fold": 2,
+   "artist": "Holy Magick",
+   "classes": [
+    "acoustic_guitar",
+    "bass_guitar",
+    "drums",
+    "electric_piano",
+    "lead_female_singer",
+    "other_keys_misc",
+    "percussion_atonal"
+   ],
+   "bleed": true
+  },
+  "e62afdcd-0c96-4bee-80c7-1c17b897a6d7": {
+   "fold": 5,
+   "artist": "Juniper",
+   "classes": [
+    "acoustic_guitar",
+    "background_vocals",
+    "bass_guitar",
+    "brass",
+    "clean_electric_guitar",
+    "drums",
+    "lead_female_singer",
+    "percussion_pitched",
+    "synth_lead"
+   ],
+   "bleed": false
+  },
+  "e9336d31-c0df-4c91-be2b-7c4420c9cd34": {
+   "fold": 3,
+   "artist": "Sunny SIde Up",
+   "classes": [
+    "acoustic_guitar",
+    "bass_guitar",
+    "drums",
+    "lead_female_singer",
+    "percussion_atonal",
+    "synth_pad"
+   ],
+   "bleed": false
+  },
+  "ea29ab4d-7f72-4331-b2a4-d3945c754211": {
+   "fold": 2,
+   "artist": "Skipsam Soo",
+   "classes": [
+    "background_vocals",
+    "bass_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "lead_male_singer"
+   ],
+   "bleed": true
+  },
+  "ea898682-08e7-4818-b516-8c0e10a4c20a": {
+   "fold": 2,
+   "artist": "Skipsam Soo",
+   "classes": [
+    "background_vocals",
+    "bass_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "lead_male_singer"
+   ],
+   "bleed": false
+  },
+  "ebea0f1d-8e23-469e-8eed-5269a9c684f0": {
+   "fold": 2,
+   "artist": "Holy Magick",
+   "classes": [
+    "background_vocals",
+    "bass_guitar",
+    "bass_synth",
+    "clean_electric_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "fx",
+    "lead_female_singer",
+    "organ",
+    "synth_lead"
+   ],
+   "bleed": true
+  },
+  "ed7576a1-2fed-4736-8368-74ac347a0718": {
+   "fold": 5,
+   "artist": "Vinegar Stroke",
+   "classes": [
+    "background_vocals",
+    "bass_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "lead_male_singer"
+   ],
+   "bleed": true
+  },
+  "ed90a89a-bf22-444d-af3d-d9ac3896ebd2": {
+   "fold": 1,
+   "artist": "Firefly",
+   "classes": [
+    "acoustic_guitar",
+    "background_vocals",
+    "bass_guitar",
+    "clean_electric_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "lead_male_singer",
+    "organ",
+    "string_section"
+   ],
+   "bleed": true
+  },
+  "ee082817-dbda-4fbf-b5aa-8dce2320ae35": {
+   "fold": 5,
+   "artist": "Kuehnel",
+   "classes": [
+    "background_vocals",
+    "clean_electric_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "grand_piano",
+    "lead_male_singer",
+    "string_section",
+    "synth_pad"
+   ],
+   "bleed": true
+  },
+  "ef1510e0-ba23-4b59-ba53-14181d73f213": {
+   "fold": 4,
+   "artist": "PaletteFace",
+   "classes": [
+    "background_vocals",
+    "bass_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "lead_male_singer"
+   ],
+   "bleed": false
+  },
+  "f0101ed8-7c32-4744-8b2a-1b621cb4833b": {
+   "fold": 3,
+   "artist": "FNDEF",
+   "classes": [
+    "background_vocals",
+    "bass_synth",
+    "clean_electric_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "fx",
+    "grand_piano",
+    "lead_male_singer",
+    "synth_pad"
+   ],
+   "bleed": true
+  },
+  "f0c565c5-fc73-4da1-b979-0fac0167f671": {
+   "fold": 3,
+   "artist": "Sunny SIde Up",
+   "classes": [
+    "acoustic_guitar",
+    "bass_guitar",
+    "drums",
+    "lead_female_singer",
+    "percussion_atonal"
+   ],
+   "bleed": false
+  },
+  "f40ffd10-4e8b-41e6-bd8a-971929ca9138": {
+   "fold": 5,
+   "artist": "The Unfortunates",
+   "classes": [
+    "bass_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "lead_male_singer"
+   ],
+   "bleed": true
+  },
+  "f4b735de-14b1-4091-a9ba-c8b30c0740a7": {
+   "fold": 5,
+   "artist": "Drawing Hands",
+   "classes": [
+    "background_vocals",
+    "bass_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "lead_male_singer"
+   ],
+   "bleed": true
+  },
+  "f4d79498-4ba0-4813-9b9e-986374242573": {
+   "fold": 5,
+   "artist": "Andy Bennett",
+   "classes": [
+    "acoustic_guitar",
+    "bass_guitar",
+    "drums",
+    "grand_piano",
+    "lead_male_singer",
+    "organ"
+   ],
+   "bleed": false
+  },
+  "f76e2c13-9a9a-4cac-b6dd-45b5111aac6d": {
+   "fold": 4,
+   "artist": "Sour Cherry",
+   "classes": [
+    "background_vocals",
+    "bass_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "lead_female_singer",
+    "percussion_atonal"
+   ],
+   "bleed": false
+  },
+  "f97e0ccd-e2a1-4da9-b8b8-c58e11adc4d9": {
+   "fold": 4,
+   "artist": "Ben James",
+   "classes": [
+    "background_vocals",
+    "bass_guitar",
+    "bass_synth",
+    "clean_electric_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "fx",
+    "grand_piano",
+    "lead_male_singer",
+    "string_section",
+    "synth_lead",
+    "synth_pad"
+   ],
+   "bleed": true
+  },
+  "f9a1d21b-bfc7-45e1-b744-c57d0a0880c3": {
+   "fold": 3,
+   "artist": "Halos On Hooligans",
+   "classes": [
+    "background_vocals",
+    "bass_guitar",
+    "bass_synth",
+    "distorted_electric_guitar",
+    "drums",
+    "fx",
+    "lead_male_singer",
+    "synth_pad"
+   ],
+   "bleed": false
+  },
+  "f9e58f4d-e361-4598-9c9a-d0a83529cc68": {
+   "fold": 3,
+   "artist": "Sunny SIde Up",
+   "classes": [
+    "acoustic_guitar",
+    "bass_guitar",
+    "drums",
+    "lead_female_singer",
+    "percussion_atonal",
+    "synth_pad"
+   ],
+   "bleed": true
+  },
+  "fa46f72c-696d-45bc-bcc5-2b3305800565": {
+   "fold": 5,
+   "artist": "Fr\u00f6st",
+   "classes": [
+    "background_vocals",
+    "bass_synth",
+    "drums",
+    "lead_female_singer",
+    "organ",
+    "percussion_atonal",
+    "synth_lead",
+    "synth_pad"
+   ],
+   "bleed": true
+  },
+  "faad432d-6ad0-492d-96f1-321eeb9685b5": {
+   "fold": 2,
+   "artist": "Holy Magick",
+   "classes": [
+    "bass_synth",
+    "distorted_electric_guitar",
+    "drums",
+    "lead_female_singer",
+    "synth_lead"
+   ],
+   "bleed": false
+  },
+  "fac94d9a-59da-4f83-9027-3eafe082ad16": {
+   "fold": 5,
+   "artist": "Calculus",
+   "classes": [
+    "background_vocals",
+    "bass_guitar",
+    "distorted_electric_guitar",
+    "drums",
+    "lead_male_singer"
+   ],
+   "bleed": false
+  },
+  "fc3c9e48-e2ac-4088-af65-68404baa7f12": {
+   "fold": 4,
+   "artist": "Ben James",
+   "classes": [
+    "background_vocals",
+    "bass_guitar",
+    "bass_synth",
+    "brass",
+    "clean_electric_guitar",
+    "drums",
+    "grand_piano",
+    "lead_male_singer",
+    "percussion_atonal",
+    "synth_lead",
+    "synth_pad"
+   ],
+   "bleed": false
+  },
+  "fcd1937f-2b21-4a78-889a-7b7e63e0ebdd": {
+   "fold": 1,
+   "artist": "Firefly",
+   "classes": [
+    "acoustic_guitar",
+    "bass_guitar",
+    "clean_electric_guitar",
+    "drums",
+    "grand_piano",
+    "lead_male_singer",
+    "string_section"
+   ],
+   "bleed": true
+  },
+  "fd6e4b4a-f33a-4f3c-aa6e-7c65fd5dc0bc": {
+   "fold": 1,
+   "artist": "Firefly",
+   "classes": [
+    "acoustic_guitar",
+    "bass_guitar",
+    "clean_electric_guitar",
+    "drums",
+    "electric_piano",
+    "grand_piano",
+    "lead_female_singer",
+    "lead_male_singer",
+    "percussion_atonal"
+   ],
+   "bleed": true
+  },
+  "fe3ae408-d35f-4c17-aa33-402238725a9d": {
+   "fold": 2,
+   "artist": "Holy Magick",
+   "classes": [
+    "bass_guitar",
+    "bass_synth",
+    "clean_electric_guitar",
+    "drums",
+    "fx",
+    "lead_female_singer",
+    "percussion_atonal"
+   ],
+   "bleed": true
+  }
+ }
+}

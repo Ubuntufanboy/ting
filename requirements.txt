@@ -1,0 +1,16 @@
+# Core
+torch
+torchaudio
+numpy
+scipy
+soundfile
+librosa
+pyyaml
+
+# Query encoder for pal.s6 (PaSST, OpenMIC weights)
+hear21passt
+
+# Optional: alternative query encoders and extra metrics
+# transformers
+# open_clip_torch
+# visqol
